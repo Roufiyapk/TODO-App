@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "CvSKBUS5G8Q",
+      "fullName": "Roufiya",
+      "email": "roufiya@gmail.com",
+      "password": "12345678"
+    }
+  ],
+  "todos": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
